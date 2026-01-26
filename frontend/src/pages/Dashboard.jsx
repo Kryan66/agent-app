@@ -5,12 +5,12 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Switch } from '@/components/ui/switch';
-import AttackChart from '../components/AttackChart';
-import DetectionChart from '../components/DetectionChart';
-import RLChart from '../components/RLChart';
-import AlertsFeed from '../components/AlertsFeed';
-import LogsViewer from '../components/LogsViewer';
-import MetricsPanel from '../components/MetricsPanel';
+import AttackChart from '@/components/AttackChart';
+import DetectionChart from '@/components/DetectionChart';
+import RLChart from '@/components/RLChart';
+import AlertsFeed from '@/components/AlertsFeed';
+import LogsViewer from '@/components/LogsViewer';
+import MetricsPanel from '@/components/MetricsPanel';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
