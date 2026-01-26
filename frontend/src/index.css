@@ -1,6 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;900&family=Inter:wght@400;500;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6, code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+:root {
+  --background: #050505;
+  --foreground: #E0E0E0;
+  --card: #0A0A0B;
+  --card-foreground: #E0E0E0;
+  --popover: #0A0A0B;
+  --popover-foreground: #E0E0E0;
+  --primary: #00F0FF;
+  --primary-foreground: #000000;
+  --secondary: #1A1A1D;
+  --secondary-foreground: #FFFFFF;
+  --muted: #1A1A1D;
+  --muted-foreground: #888888;
+  --accent: #1F1F23;
+  --accent-foreground: #FFFFFF;
+  --destructive: #FF003C;
+  --destructive-foreground: #FFFFFF;
+  --border: #2A2A2E;
+  --input: #1A1A1D;
+  --ring: #00F0FF;
+  --success: #05FFA1;
+  --warning: #FFD600;
+  --info: #2E9AFE;
+  --radius: 0rem;
+}
+
+.scanline-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.2)) 0 0 / 100% 4px;
+  opacity: 0.3;
+}
 
 body {
     margin: 0;
