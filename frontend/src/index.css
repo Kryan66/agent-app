@@ -11,6 +11,7 @@
   body {
     @apply bg-background text-foreground;
     font-family: 'Inter', sans-serif;
+    color: #E0E0E0;
   }
   h1, h2, h3, h4, h5, h6, code, pre {
     font-family: 'JetBrains Mono', monospace;
@@ -18,28 +19,28 @@
 }
 
 :root {
-  --background: #050505;
-  --foreground: #E0E0E0;
-  --card: #0A0A0B;
-  --card-foreground: #E0E0E0;
-  --popover: #0A0A0B;
-  --popover-foreground: #E0E0E0;
-  --primary: #00F0FF;
-  --primary-foreground: #000000;
-  --secondary: #1A1A1D;
-  --secondary-foreground: #FFFFFF;
-  --muted: #1A1A1D;
-  --muted-foreground: #888888;
-  --accent: #1F1F23;
-  --accent-foreground: #FFFFFF;
-  --destructive: #FF003C;
-  --destructive-foreground: #FFFFFF;
-  --border: #2A2A2E;
-  --input: #1A1A1D;
-  --ring: #00F0FF;
-  --success: #05FFA1;
-  --warning: #FFD600;
-  --info: #2E9AFE;
+  --background: 5 5 5;
+  --foreground: 224 224 224;
+  --card: 10 10 11;
+  --card-foreground: 224 224 224;
+  --popover: 10 10 11;
+  --popover-foreground: 224 224 224;
+  --primary: 0 240 255;
+  --primary-foreground: 0 0 0;
+  --secondary: 26 26 29;
+  --secondary-foreground: 255 255 255;
+  --muted: 26 26 29;
+  --muted-foreground: 136 136 136;
+  --accent: 31 31 35;
+  --accent-foreground: 255 255 255;
+  --destructive: 255 0 60;
+  --destructive-foreground: 255 255 255;
+  --border: 42 42 46;
+  --input: 26 26 29;
+  --ring: 0 240 255;
+  --success: 5 255 161;
+  --warning: 255 214 0;
+  --info: 46 154 254;
   --radius: 0rem;
 }
 
