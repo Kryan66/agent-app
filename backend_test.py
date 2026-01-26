@@ -195,7 +195,8 @@ class CyberDefenseAPITester:
         if self.failed_tests:
             print(f"\n❌ FAILED TESTS:")
             for failure in self.failed_tests:
-                print(f"   - {failure.get('test', 'Unknown')}: {failure.get('error', f\"Expected {failure.get('expected')}, got {failure.get('actual')}\")}")
+                error_msg = failure.get('error', f"Expected {failure.get('expected')}, got {failure.get('actual')}")
+                print(f"   - {failure.get('test', 'Unknown')}: {error_msg}")
         
         return self.tests_passed == self.tests_run
 
